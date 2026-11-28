@@ -23,11 +23,10 @@ The model follows a relational lookup design centered around two fact tables and
 - **What-If Pricing:** `Adjusted Price`, `Adjusted Revenue`, and `Adjusted Profit`.
 
 ## Dashboard Walkthrough
-> Replace the image paths below with your exported PNGs inside `screenshots/`.
 
 ### 1. Executive Overview & Product Performance
 Tracks headline KPIs (`$24.9M` revenue, `$10.5M` profit, `25.2K` orders, `2.2%` return rate), revenue trends, category order volume, monthly deltas, and top products (such as *Fender Set - Mountain* and *Sport-100 Helmet* variants).
-![Executive Overview](screenshots/exec-dashboard.jpg)
+![Executive Overview](screenshots/Exec-Dashboard.jpg)
 
 ### 2. Regional Sales Distribution
 Maps geographic performance across North America, Europe, and Australia.
@@ -35,11 +34,11 @@ Maps geographic performance across North America, Europe, and Australia.
 
 ### 3. Product Targets & Price Adjustment Simulation
 Evaluates product-level gauges against targets, compares `Total Profit` vs. `Adjusted Profit` under interactive `Price Adjustment (%)` changes, and supports metric selection.
-![Product Scenario Analysis](screenshots/product-detail.jpg)
+![Product Scenario Analysis](screenshots/Product-Detail.jpg)
 
 ### 4. Customer Segmentation & Top Customers
 Analyzes `17.4K` unique customers and `$1,431` average revenue per customer by income level, occupation, and top-performing customers.
-![Customer Insights](screenshots/customer-detail.jpg)
+![Customer Insights](screenshots/Customer-Detail.jpg)
 
 ## How to View
 1. **Quick View (No Power BI required):** Open [`report/AdventureWorks-Report.pdf`](report/AdventureWorks-Report.pdf) or browse the screenshots above.
