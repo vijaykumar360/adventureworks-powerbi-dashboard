@@ -29,7 +29,7 @@ Tracks headline KPIs (`$24.9M` revenue, `$10.5M` profit, `25.2K` orders, `2.2%` 
 ![Executive Overview](screenshots/Exec-Dashboard.jpg)
 
 ### 2. Regional Sales Distribution
-Maps geographic performance across North America, Europe, and Pacafic.
+Maps geographic performance across North America, Europe, and Pacific.
 ![Regional Performance](screenshots/Map.jpg)
 
 ### 3. Product Targets & Price Adjustment Simulation
