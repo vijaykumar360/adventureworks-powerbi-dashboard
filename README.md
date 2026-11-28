@@ -27,7 +27,7 @@ The model follows a relational lookup design centered around two fact tables and
 
 ### 1. Executive Overview & Product Performance
 Tracks headline KPIs (`$24.9M` revenue, `$10.5M` profit, `25.2K` orders, `2.2%` return rate), revenue trends, category order volume, monthly deltas, and top products (such as *Fender Set - Mountain* and *Sport-100 Helmet* variants).
-![Executive Overview](screenshots/01-executive-overview.png)
+![Executive Overview](screenshots/exec-dashboard.png)
 
 ### 2. Regional Sales Distribution
 Maps geographic performance across North America, Europe, and Australia.
